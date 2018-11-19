@@ -1,4 +1,5 @@
 ## 这里是 wiki界面大家喜欢的记得收藏点赞哦
+[第三篇请看](https://github.com/Aemple/HomeWork/wiki/%E8%BF%99%E4%BA%8B%E7%AC%AC%E4%B8%89%E6%89%B9)
 
 1. 获得首发机会大家看法
 `  ` body,`
